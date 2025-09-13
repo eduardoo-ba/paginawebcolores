@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    color: white;
+}
+
+body.index { background-color: grey; }
+body.rojo { background-color: red; }
+body.verde { background-color: green; }
+body.azul { background-color: blue; }
+
+header {
+    background-color: #333;
+    padding: 10px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+}
+
+
+main {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    max-width: 150px;
+    height: 150px;
+    margin-top: 20px;
+}
